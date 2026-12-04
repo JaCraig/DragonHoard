@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="3.0.1"></a>
+## [3.0.1](https://www.github.com/JaCraig/DragonHoard/releases/tag/v3.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([fe8a4e6](https://www.github.com/JaCraig/DragonHoard/commit/fe8a4e616c30748c41c794f799befef757eee89b))
+
+### Other
+
+* Merge pull request #164 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([1646cc5](https://www.github.com/JaCraig/DragonHoard/commit/1646cc5403d08d31439d2e484f3db116edf19648))
+* Change Dependabot workflow trigger to pull_request ([7369f7f](https://www.github.com/JaCraig/DragonHoard/commit/7369f7f08dc7d603354cd705e04ae2ca404d0bd7))
+
 <a name="3.0.0"></a>
 ## [3.0.0](https://www.github.com/JaCraig/DragonHoard/releases/tag/v3.0.0) (2026-11-12)
 
